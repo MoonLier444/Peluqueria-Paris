@@ -335,17 +335,19 @@ address {
   line-height: 1;
 }
 
-/* Logo imagen con fondo blanco eliminado por mix-blend-mode */
+/* Logo en nav: fondo blanco desaparece con multiply sobre el beige de la web */
 .nav__logo-img {
   display: block;
-  height: 48px;
+  height: 46px;
   width: auto;
+  max-width: 160px;
+  object-fit: contain;
   mix-blend-mode: multiply;
   transition: opacity var(--duration-sm) ease;
 }
 
 .nav__logo:hover .nav__logo-img {
-  opacity: 0.85;
+  opacity: 0.82;
 }
 
 .nav__links {
@@ -1714,11 +1716,13 @@ address {
   border-top: 1px solid var(--color-border);
 }
 
-/* Logo en contacto con mix-blend-mode para eliminar fondo */
+/* Logo en contacto: mismo fondo beige claro → multiply elimina el blanco */
 .contact__brand-logo {
   display: block;
   height: 40px;
   width: auto;
+  max-width: 150px;
+  object-fit: contain;
   mix-blend-mode: multiply;
 }
 
@@ -1769,13 +1773,22 @@ address {
   gap: 0.2rem;
 }
 
-/* Logo en footer: sobre fondo oscuro, usamos screen para hacerlo claro */
+/* El logo tiene fondo blanco. En el footer oscuro lo colocamos sobre
+   su propio fondo beige para que sea legible sin filtros ni distorsión. */
+.footer__logo-wrap {
+  display: inline-flex;
+  align-items: center;
+  background-color: var(--color-bg);
+  border-radius: var(--radius-sm);
+  padding: 5px 10px;
+}
+
 .footer__logo-img {
   display: block;
-  height: 40px;
+  height: 34px;
   width: auto;
-  filter: invert(1) sepia(1) saturate(1.5) hue-rotate(5deg) brightness(1.1);
-  opacity: 0.9;
+  max-width: 130px;
+  object-fit: contain;
 }
 
 .footer__since {
