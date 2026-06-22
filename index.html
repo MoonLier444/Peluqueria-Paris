@@ -1,0 +1,737 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Peluquería y Estética París — Más de 55 años cuidando el cabello en Santa Eulària des Riu, Ibiza. Peluquería familiar con productos 100% naturales y orgánicos desde 1967." />
+  <meta name="keywords" content="peluquería Ibiza, peluquería Santa Eulária, estética Ibiza, productos naturales, Artego, coloración, balayage" />
+  <title>Peluquería y Estética París — Desde 1967, Ibiza</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500&family=Playfair+Display:ital,wght@0,400;0,500;0,700;1,400;1,500&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,300;1,9..40,400&display=swap" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ============================================================
+       NAVEGACIÓN
+  ============================================================ -->
+  <nav class="nav" id="nav" role="navigation" aria-label="Navegación principal">
+    <div class="nav__inner">
+      <a href="#inicio" class="nav__logo" aria-label="Peluquería París — Inicio">
+        <span class="nav__logo-name">París</span>
+        <span class="nav__logo-sub">Peluquería &amp; Estética · 1967</span>
+      </a>
+
+      <ul class="nav__links" id="navLinks" role="list">
+        <li><a href="#nosotros" class="nav__link">Nosotros</a></li>
+        <li><a href="#servicios" class="nav__link">Servicios</a></li>
+        <li><a href="#productos" class="nav__link">Productos</a></li>
+        <li><a href="#equipo" class="nav__link">Equipo</a></li>
+        <li><a href="#testimonios" class="nav__link">Opiniones</a></li>
+        <li><a href="#contacto" class="nav__link">Contacto</a></li>
+        <li>
+          <a href="https://www.fresha.com" target="_blank" rel="noopener noreferrer" class="nav__cta btn btn--sm">
+            Reservar cita
+          </a>
+        </li>
+      </ul>
+
+      <button class="nav__burger" id="navBurger" aria-label="Abrir menú" aria-expanded="false" aria-controls="navLinks">
+        <span class="nav__burger-bar"></span>
+        <span class="nav__burger-bar"></span>
+        <span class="nav__burger-bar"></span>
+      </button>
+    </div>
+  </nav>
+
+
+  <!-- ============================================================
+       HERO — EL LEGADO DESDE 1967
+  ============================================================ -->
+  <section class="hero" id="inicio" aria-label="Bienvenida">
+
+    <!-- Marca de agua con el año -->
+    <div class="hero__year-bg" aria-hidden="true">1967</div>
+
+    <!-- Elementos decorativos -->
+    <div class="hero__deco hero__deco--circle" aria-hidden="true"></div>
+    <div class="hero__deco hero__deco--line" aria-hidden="true"></div>
+
+    <div class="hero__layout">
+
+      <!-- Columna de texto -->
+      <div class="hero__content">
+        <p class="hero__eyebrow">Santa Eulària des Riu · Ibiza</p>
+
+        <h1 class="hero__title">
+          Más de 55 años<br />
+          <em>cuidando el cabello</em><br />
+          de Ibiza
+        </h1>
+
+        <p class="hero__body">
+          Peluquería y estética familiar en el corazón de Santa Eulària.
+          Productos 100&nbsp;% naturales y orgánicos desde 1967.
+        </p>
+
+        <div class="hero__actions">
+          <a href="https://www.fresha.com" target="_blank" rel="noopener noreferrer" class="btn btn--primary">
+            Reservar cita
+          </a>
+          <a href="#servicios" class="btn btn--ghost">
+            Nuestros servicios
+          </a>
+        </div>
+
+        <!-- Indicadores de confianza -->
+        <div class="hero__trust">
+          <div class="hero__trust-item">
+            <span class="hero__trust-num" id="yearsCounter">0</span>
+            <span class="hero__trust-label">años de historia</span>
+          </div>
+          <div class="hero__trust-divider" aria-hidden="true"></div>
+          <div class="hero__trust-item">
+            <span class="hero__trust-num">3</span>
+            <span class="hero__trust-label">generaciones de clientas</span>
+          </div>
+          <div class="hero__trust-divider" aria-hidden="true"></div>
+          <div class="hero__trust-item">
+            <span class="hero__trust-num">100%</span>
+            <span class="hero__trust-label">productos naturales</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Columna visual -->
+      <div class="hero__visual" aria-hidden="true">
+        <div class="hero__image-frame" id="heroParallax">
+          <div class="hero__image-inner">
+            <div class="hero__image-placeholder">
+              <!-- Imagen de fondo mediante CSS -->
+              <div class="hero__image-overlay"></div>
+            </div>
+          </div>
+        </div>
+        <!-- Badge flotante -->
+        <div class="hero__badge">
+          <span class="hero__badge-year">1967</span>
+          <span class="hero__badge-text">Fundación<br />familiar</span>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Scroll indicator -->
+    <div class="hero__scroll" aria-label="Desplázate hacia abajo">
+      <span class="hero__scroll-line"></span>
+      <span class="hero__scroll-label">Descubre nuestra historia</span>
+    </div>
+
+  </section>
+
+
+  <!-- ============================================================
+       SOBRE NOSOTROS
+  ============================================================ -->
+  <section class="about" id="nosotros" aria-labelledby="about-title">
+    <div class="about__layout container">
+
+      <!-- Bloque visual izquierda -->
+      <div class="about__visual reveal">
+        <div class="about__photo-frame">
+          <div class="about__photo about__photo--main">
+            <!-- Fotografía principal vintage -->
+            <div class="about__photo-img about__photo-img--1"></div>
+          </div>
+          <div class="about__photo about__photo--secondary">
+            <div class="about__photo-img about__photo-img--2"></div>
+          </div>
+        </div>
+
+        <!-- Dato flotante -->
+        <div class="about__floating-stat">
+          <span class="about__floating-num">+55</span>
+          <span class="about__floating-label">años de historia</span>
+        </div>
+      </div>
+
+      <!-- Contenido derecha -->
+      <div class="about__content reveal">
+        <p class="section-eyebrow">Nuestra historia</p>
+        <h2 class="section-title" id="about-title">
+          Una historia de<br /><em>belleza natural</em>
+        </h2>
+
+        <p class="about__lead">
+          Desde 1967, tres generaciones de clientas han confiado en nosotras
+          para cuidar su cabello. Somos un negocio familiar con alma.
+        </p>
+
+        <p class="about__body">
+          Combinamos décadas de experiencia con los mejores productos orgánicos
+          y naturales del mercado. Nuestra trayectoria incluye formación y trabajo
+          en Madrid y Londres, lo que nos ha permitido traer las técnicas más
+          avanzadas al corazón de Ibiza, sin perder jamás la cercanía y el cuidado
+          que nos caracteriza desde el primer día.
+        </p>
+
+        <!-- Tarjetas de valor -->
+        <div class="about__values">
+          <div class="about__value">
+            <div class="about__value-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+            </div>
+            <div>
+              <h3 class="about__value-title">Más de 55 años</h3>
+              <p class="about__value-text">De experiencia en el cuidado capilar</p>
+            </div>
+          </div>
+          <div class="about__value">
+            <div class="about__value-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            </div>
+            <div>
+              <h3 class="about__value-title">Negocio familiar</h3>
+              <p class="about__value-text">Tres generaciones de confianza y cercanía</p>
+            </div>
+          </div>
+          <div class="about__value">
+            <div class="about__value-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            </div>
+            <div>
+              <h3 class="about__value-title">Productos Artego</h3>
+              <p class="about__value-text">Fórmulas naturales y orgánicas certificadas</p>
+            </div>
+          </div>
+          <div class="about__value">
+            <div class="about__value-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+            </div>
+            <div>
+              <h3 class="about__value-title">Experiencia internacional</h3>
+              <p class="about__value-text">Formadas en Madrid y Londres</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       SERVICIOS
+  ============================================================ -->
+  <section class="services" id="servicios" aria-labelledby="services-title">
+
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-eyebrow">Lo que ofrecemos</p>
+        <h2 class="section-title" id="services-title">
+          La experiencia de<br /><em>un salón completo</em>
+        </h2>
+        <p class="section-subtitle">
+          Dos universos de belleza, una misma dedicación artesanal.
+        </p>
+      </div>
+    </div>
+
+    <div class="services__layout container">
+
+      <!-- Universo Peluquería -->
+      <div class="services__universe services__universe--hair reveal">
+        <div class="services__universe-visual" aria-hidden="true">
+          <div class="services__universe-img services__universe-img--hair"></div>
+          <div class="services__universe-overlay">
+            <span class="services__universe-label">Peluquería</span>
+          </div>
+        </div>
+
+        <div class="services__universe-list">
+          <h3 class="services__universe-title">Peluquería</h3>
+          <p class="services__universe-intro">
+            Arte, técnica y experiencia al servicio de tu cabello.
+          </p>
+
+          <ul class="services__list" role="list">
+            <li class="services__item">
+              <span class="services__item-name">Cortes personalizados</span>
+            </li>
+            <li class="services__item">
+              <span class="services__item-name">Coloración</span>
+            </li>
+            <li class="services__item services__item--highlight">
+              <span class="services__item-name">Mechas balayage</span>
+            </li>
+            <li class="services__item">
+              <span class="services__item-name">Babylights</span>
+            </li>
+            <li class="services__item">
+              <span class="services__item-name">Mechas con gorro</span>
+            </li>
+            <li class="services__item services__item--price">
+              <span class="services__item-name">Mechas bicolor</span>
+              <span class="services__item-price">desde 42€</span>
+            </li>
+            <li class="services__item">
+              <span class="services__item-name">Alisados</span>
+            </li>
+            <li class="services__item services__item--price">
+              <span class="services__item-name">Permanentes</span>
+              <span class="services__item-price">desde 39€</span>
+            </li>
+            <li class="services__item">
+              <span class="services__item-name">Tratamientos de queratina</span>
+            </li>
+            <li class="services__item">
+              <span class="services__item-name">Hidratación y rejuvenecimiento capilar</span>
+            </li>
+            <li class="services__item">
+              <span class="services__item-name">Peinados y recogidos</span>
+            </li>
+          </ul>
+
+          <a href="https://www.fresha.com" target="_blank" rel="noopener noreferrer" class="btn btn--primary btn--sm">
+            Reservar en peluquería
+          </a>
+        </div>
+      </div>
+
+      <!-- Separador visual -->
+      <div class="services__divider" aria-hidden="true">
+        <div class="services__divider-line"></div>
+        <div class="services__divider-ornament">✦</div>
+        <div class="services__divider-line"></div>
+      </div>
+
+      <!-- Universo Estética -->
+      <div class="services__universe services__universe--aesthetics reveal">
+        <div class="services__universe-list services__universe-list--right">
+          <h3 class="services__universe-title">Estética</h3>
+          <p class="services__universe-intro">
+            Rituales de cuidado para realzar tu belleza natural.
+          </p>
+
+          <ul class="services__list" role="list">
+            <li class="services__item">
+              <span class="services__item-name">Tratamientos faciales</span>
+            </li>
+            <li class="services__item services__item--highlight">
+              <span class="services__item-name">Depilación</span>
+            </li>
+            <li class="services__item">
+              <span class="services__item-name">Manicura</span>
+            </li>
+            <li class="services__item">
+              <span class="services__item-name">Pedicura</span>
+            </li>
+          </ul>
+
+          <a href="https://www.fresha.com" target="_blank" rel="noopener noreferrer" class="btn btn--secondary btn--sm">
+            Reservar en estética
+          </a>
+        </div>
+
+        <div class="services__universe-visual" aria-hidden="true">
+          <div class="services__universe-img services__universe-img--aesthetics"></div>
+          <div class="services__universe-overlay services__universe-overlay--light">
+            <span class="services__universe-label">Estética</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       PRODUCTOS — ARTEGO
+  ============================================================ -->
+  <section class="products" id="productos" aria-labelledby="products-title">
+    <div class="products__layout container">
+
+      <!-- Contenido -->
+      <div class="products__content reveal">
+        <p class="section-eyebrow section-eyebrow--light">Filosofía de producto</p>
+        <h2 class="section-title section-title--light" id="products-title">
+          Belleza<br /><em>consciente</em>
+        </h2>
+
+        <p class="products__body">
+          Trabajamos con <strong>Artego</strong>, una marca comprometida con una belleza
+          más natural, utilizando fórmulas éticas, ingredientes seleccionados y tecnología
+          <em>phytotechnology</em> para cuidar tu cabello respetando su esencia.
+        </p>
+
+        <div class="products__pillars">
+          <div class="products__pillar">
+            <div class="products__pillar-icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M12 22c0 0-8-4.5-8-11.8C4 5.9 7.6 3 12 3s8 2.9 8 7.2C20 17.5 12 22 12 22z"/></svg>
+            </div>
+            <span>Ingredientes naturales seleccionados</span>
+          </div>
+          <div class="products__pillar">
+            <div class="products__pillar-icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+            </div>
+            <span>Fórmulas éticas y responsables</span>
+          </div>
+          <div class="products__pillar">
+            <div class="products__pillar-icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><circle cx="12" cy="12" r="3"/><path d="M12 1v4M12 19v4M4.22 4.22l2.83 2.83M16.95 16.95l2.83 2.83M1 12h4M19 12h4M4.22 19.78l2.83-2.83M16.95 7.05l2.83-2.83"/></svg>
+            </div>
+            <span>Tecnología phytotechnology</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Visual -->
+      <div class="products__visual reveal" aria-hidden="true">
+        <div class="products__image-frame">
+          <div class="products__image"></div>
+        </div>
+        <div class="products__badge">
+          <span>100%</span>
+          Natural<br />&amp; Orgánico
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       EQUIPO
+  ============================================================ -->
+  <section class="team" id="equipo" aria-labelledby="team-title">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-eyebrow">Las personas detrás del salón</p>
+        <h2 class="section-title" id="team-title">
+          El alma<br /><em>del salón</em>
+        </h2>
+      </div>
+
+      <div class="team__grid">
+
+        <!-- Loli -->
+        <article class="team__member reveal" aria-label="Loli — Directora y Peluquera Especialista">
+          <div class="team__photo-wrapper">
+            <div class="team__photo team__photo--loli">
+              <div class="team__photo-overlay">
+                <p class="team__photo-bio">
+                  Directora con más de 40 años de experiencia, formada en Madrid y
+                  Londres. Especialista en técnicas de coloración y tratamientos capilares.
+                </p>
+              </div>
+            </div>
+            <div class="team__name-overlay">
+              <h3 class="team__name">Loli</h3>
+              <p class="team__role">Directora &amp; Peluquera Especialista</p>
+            </div>
+          </div>
+        </article>
+
+        <!-- Erika -->
+        <article class="team__member team__member--offset reveal" aria-label="Erika — Peluquera y Especialista en Color">
+          <div class="team__photo-wrapper">
+            <div class="team__photo team__photo--erika">
+              <div class="team__photo-overlay">
+                <p class="team__photo-bio">
+                  Especialista en coloración contemporánea: balayage, babylights y
+                  técnicas de degradado que realzan la belleza natural de cada clienta.
+                </p>
+              </div>
+            </div>
+            <div class="team__name-overlay">
+              <h3 class="team__name">Erika</h3>
+              <p class="team__role">Peluquera &amp; Especialista en Color</p>
+            </div>
+          </div>
+        </article>
+
+        <!-- Equipo Estética -->
+        <article class="team__member reveal" aria-label="Equipo de Estética">
+          <div class="team__photo-wrapper">
+            <div class="team__photo team__photo--estetica">
+              <div class="team__photo-overlay">
+                <p class="team__photo-bio">
+                  Especialistas en rituales de cuidado facial y corporal que
+                  combinan técnicas depurativas con productos de alta calidad natural.
+                </p>
+              </div>
+            </div>
+            <div class="team__name-overlay">
+              <h3 class="team__name">Equipo Estética</h3>
+              <p class="team__role">Especialistas en Cuidado Facial &amp; Corporal</p>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       TESTIMONIOS
+  ============================================================ -->
+  <section class="testimonials" id="testimonios" aria-labelledby="testimonials-title">
+
+    <div class="testimonials__bg-text" aria-hidden="true">París</div>
+
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-eyebrow">Lo que dicen nuestras clientas</p>
+        <h2 class="section-title" id="testimonials-title">
+          Generaciones<br /><em>de confianza</em>
+        </h2>
+      </div>
+
+      <!-- Carrusel -->
+      <div class="carousel" role="region" aria-label="Testimonios de clientas" aria-roledescription="carrusel">
+        <div class="carousel__track" id="carouselTrack">
+
+          <article class="carousel__slide" role="group" aria-roledescription="diapositiva" aria-label="Testimonio 1 de 4">
+            <blockquote class="testimonial">
+              <div class="testimonial__quote-mark" aria-hidden="true">"</div>
+              <p class="testimonial__text">
+                Llevo años yendo a Maria y me haga lo que me haga, es maravilloso.
+                Los productos que utiliza, bio, y la profesionalidad, hacen una ecuación
+                magnífica. Mi pelo siempre está brillante y suave.
+              </p>
+              <footer class="testimonial__footer">
+                <div class="testimonial__stars" aria-label="5 estrellas">★★★★★</div>
+                <cite class="testimonial__author">— Cliente habitual</cite>
+              </footer>
+            </blockquote>
+          </article>
+
+          <article class="carousel__slide" role="group" aria-roledescription="diapositiva" aria-label="Testimonio 2 de 4">
+            <blockquote class="testimonial">
+              <div class="testimonial__quote-mark" aria-hidden="true">"</div>
+              <p class="testimonial__text">
+                Siempre vuelvo porque me encanta cómo me corta el pelo.
+                Además trabaja solo con productos naturales y ecológicos.
+              </p>
+              <footer class="testimonial__footer">
+                <div class="testimonial__stars" aria-label="5 estrellas">★★★★★</div>
+                <cite class="testimonial__author">— Cliente fiel</cite>
+              </footer>
+            </blockquote>
+          </article>
+
+          <article class="carousel__slide" role="group" aria-roledescription="diapositiva" aria-label="Testimonio 3 de 4">
+            <blockquote class="testimonial">
+              <div class="testimonial__quote-mark" aria-hidden="true">"</div>
+              <p class="testimonial__text">
+                Muy profesionales y simpáticos. Se nota que hacen su trabajo con
+                amor y me encanta el resultado.
+              </p>
+              <footer class="testimonial__footer">
+                <div class="testimonial__stars" aria-label="5 estrellas">★★★★★</div>
+                <cite class="testimonial__author">— Reseña Google</cite>
+              </footer>
+            </blockquote>
+          </article>
+
+          <article class="carousel__slide" role="group" aria-roledescription="diapositiva" aria-label="Testimonio 4 de 4">
+            <blockquote class="testimonial">
+              <div class="testimonial__quote-mark" aria-hidden="true">"</div>
+              <p class="testimonial__text">
+                Como siempre todo perfecto. 100% recomendable.
+              </p>
+              <footer class="testimonial__footer">
+                <div class="testimonial__stars" aria-label="5 estrellas">★★★★★</div>
+                <cite class="testimonial__author">— Cliente verificada</cite>
+              </footer>
+            </blockquote>
+          </article>
+
+        </div>
+
+        <!-- Controles -->
+        <div class="carousel__controls">
+          <button class="carousel__btn carousel__btn--prev" id="carouselPrev" aria-label="Testimonio anterior">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polyline points="15 18 9 12 15 6"/></svg>
+          </button>
+
+          <div class="carousel__dots" id="carouselDots" role="tablist" aria-label="Seleccionar testimonio">
+            <button class="carousel__dot carousel__dot--active" role="tab" aria-selected="true" aria-label="Testimonio 1" data-index="0"></button>
+            <button class="carousel__dot" role="tab" aria-selected="false" aria-label="Testimonio 2" data-index="1"></button>
+            <button class="carousel__dot" role="tab" aria-selected="false" aria-label="Testimonio 3" data-index="2"></button>
+            <button class="carousel__dot" role="tab" aria-selected="false" aria-label="Testimonio 4" data-index="3"></button>
+          </div>
+
+          <button class="carousel__btn carousel__btn--next" id="carouselNext" aria-label="Siguiente testimonio">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polyline points="9 18 15 12 9 6"/></svg>
+          </button>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       CTA FINAL
+  ============================================================ -->
+  <section class="cta-final" id="reserva" aria-labelledby="cta-title">
+
+    <div class="cta-final__deco" aria-hidden="true"></div>
+
+    <div class="container">
+      <div class="cta-final__content reveal">
+
+        <p class="section-eyebrow section-eyebrow--gold">Reserva tu momento</p>
+
+        <h2 class="cta-final__title" id="cta-title">
+          Únete a nuestra familia<br />
+          <em>de más de 55 años</em>
+        </h2>
+
+        <p class="cta-final__body">
+          Reserva tu cita en Peluquería París y descubre por qué generaciones
+          de clientas siguen confiando en nuestras manos.
+        </p>
+
+        <a href="https://www.fresha.com" target="_blank" rel="noopener noreferrer" class="btn btn--gold">
+          Reservar en Fresha
+        </a>
+
+        <div class="cta-final__trust">
+          <span>Confirmación inmediata</span>
+          <span class="cta-final__dot" aria-hidden="true">·</span>
+          <span>Sin tarjeta requerida</span>
+          <span class="cta-final__dot" aria-hidden="true">·</span>
+          <span>Cancelación flexible</span>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       CONTACTO Y MAPA
+  ============================================================ -->
+  <section class="contact" id="contacto" aria-labelledby="contact-title">
+    <div class="contact__layout container">
+
+      <!-- Columna info -->
+      <div class="contact__info reveal">
+
+        <p class="section-eyebrow">Encuéntranos</p>
+        <h2 class="section-title contact__title" id="contact-title">
+          Visítanos en<br /><em>Santa Eulària</em>
+        </h2>
+
+        <address class="contact__address">
+
+          <div class="contact__detail">
+            <div class="contact__detail-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            </div>
+            <div>
+              <strong class="contact__detail-label">Dirección</strong>
+              <p class="contact__detail-text">
+                Plaza de Isidoro Macabich<br />
+                Santa Eulària des Riu<br />
+                07840 Ibiza
+              </p>
+            </div>
+          </div>
+
+          <div class="contact__detail">
+            <div class="contact__detail-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.29 2 2 0 0 1 3.6 1h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L7.91 8.63a16 16 0 0 0 6 6l.94-.94a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            </div>
+            <div>
+              <strong class="contact__detail-label">Teléfono</strong>
+              <a href="tel:+34971331829" class="contact__detail-link">+34 971 33 18 29</a>
+            </div>
+          </div>
+
+          <div class="contact__detail">
+            <div class="contact__detail-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+            </div>
+            <div>
+              <strong class="contact__detail-label">Web</strong>
+              <a href="https://peluqueriayesteticaparis.com" target="_blank" rel="noopener noreferrer" class="contact__detail-link">peluqueriayesteticaparis.com</a>
+            </div>
+          </div>
+
+          <div class="contact__detail">
+            <div class="contact__detail-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+            </div>
+            <div>
+              <strong class="contact__detail-label">Reservas online</strong>
+              <a href="https://www.fresha.com" target="_blank" rel="noopener noreferrer" class="contact__detail-link">Reservar en Fresha</a>
+            </div>
+          </div>
+
+        </address>
+
+        <div class="contact__brand">
+          <span class="contact__brand-name">Peluquería y Estética París</span>
+          <span class="contact__brand-since">Desde 1967 · Santa Eulària des Riu · Ibiza</span>
+        </div>
+
+      </div>
+
+      <!-- Columna mapa -->
+      <div class="contact__map reveal">
+        <div class="contact__map-frame">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3074.7!2d1.5321!3d38.9841!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1295ee15d29b10c1%3A0x2c7d2c7f8c7a8c00!2sPeluquer%C3%ADa%20y%20Est%C3%A9tica%20Par%C3%ADs!5e0!3m2!1ses!2ses!4v1700000000000!5m2!1ses!2ses"
+            width="100%"
+            height="100%"
+            style="border:0;"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            title="Mapa de Peluquería y Estética París en Santa Eulària des Riu, Ibiza"
+          ></iframe>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       FOOTER
+  ============================================================ -->
+  <footer class="footer" role="contentinfo">
+    <div class="footer__inner container">
+
+      <div class="footer__brand">
+        <span class="footer__logo">París</span>
+        <span class="footer__since">Peluquería &amp; Estética · Desde 1967</span>
+      </div>
+
+      <nav class="footer__nav" aria-label="Navegación del pie de página">
+        <a href="#nosotros" class="footer__link">Nosotros</a>
+        <a href="#servicios" class="footer__link">Servicios</a>
+        <a href="#equipo" class="footer__link">Equipo</a>
+        <a href="#testimonios" class="footer__link">Opiniones</a>
+        <a href="#contacto" class="footer__link">Contacto</a>
+      </nav>
+
+      <p class="footer__legal">
+        © <span id="footerYear"></span> Peluquería y Estética París · Santa Eulària des Riu, Ibiza
+      </p>
+
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
